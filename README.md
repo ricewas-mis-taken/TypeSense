@@ -277,9 +277,11 @@ This project builds on and extends:
 
 * Zero key content captured — timing and category only
 * The raw per-event log stays on the participant's PC and is never uploaded; only computed feature rows are
-* Data stored on researcher-controlled server, never third-party cloud
+* **Data access:** collected data is stored on a researcher-controlled private server and is accessible only to the researcher (Lucas Tang). It is never shared with third parties or stored on third-party cloud infrastructure
 * Participant IDs are random session UUIDs, not names
-* Participants can withdraw at any time and request data deletion
+* **Data retention:** data is kept indefinitely to support longitudinal analysis, model retraining, and cross-study validation. Participants who wish to have their data deleted may do so at any time by emailing the researcher at the address provided below — include your participant ID (shown via the tray icon → Show ID) and all associated data will be removed from the server within 7 days
+* **Recruitment:** participants are recruited primarily through Reddit, Discord, and direct email outreach. Target sample size for the GSDSEF submission is 10–20 participants
+* Participants can withdraw at any time by using the tray icon → Uninstall Logger
 * IRB application in preparation (likely Exempt under 45 CFR 46.104(d)(2))
 
 ---
@@ -289,6 +291,7 @@ This project builds on and extends:
 **Lucas Tang** — Independent researcher, San Diego CA
 Project started 4.11.2026 | V1 complete 5.25.2026 | V2 (expanded features) 11.2026
 GitHub: [@ricewas-mis-taken](https://github.com/ricewas-mis-taken)
+Contact / data deletion requests: lukeskywalker.masterpro@gmail.com
 
 Implementation assisted by AI tools; research design, study protocol, and analysis choices are the author's own.
 
